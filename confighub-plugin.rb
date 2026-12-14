@@ -11,20 +11,20 @@ class ConfighubPlugin < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-darwin-arm64.gz"
-      sha256 "5b3a44616b3c7056835c4ee62e20528b2b492325641c7e264f500c89eef0909f"
+      sha256 "c12d49159d1057adea8b503e3a979060fdfcac6755e03690b6c361daa41208cf"
     else
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-darwin-amd64.gz"
-      sha256 "351691c76637cad6976e0fd70a945f3a6c6868b175d70260a670cb9ba569e05d"
+      sha256 "63fada818600aa206d8ea030079d5d95cfa906444f295eb6e8203f965d8ca83e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-linux-arm64.gz"
-      sha256 "92750b911a8f87fd767bffd370cd0c0074759011c22241ec36b3fa45487bcfd2"
+      sha256 "18a1830855d53b9bc06529f5b9d5fea8e94cfee374060d030ec0b4019e22f975"
     else
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-linux-amd64.gz"
-      sha256 "8e604ac361fa9e4f801ddfd2bb5db1fefa034be1f604d8b0d003ee64eff56576"
+      sha256 "2cdc484cc1e941871ab337059e61e83a1997c46318a20e672b5de579e35131be"
     end
   end
 
