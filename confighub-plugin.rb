@@ -5,26 +5,26 @@
 class ConfighubPlugin < Formula
   desc "Durable configuration memory, field locks, and prod holds for coding agents"
   homepage "https://confighub.github.io/helm-expt/ai-agents/"
-  version "0.99.75"
+  version "0.99.76"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-darwin-arm64.gz"
-      sha256 "f5eba3a42fd27d6e190503229457956d7238597eb48be082f03e6250b8a9c336"
+      sha256 "aa888d6d21599d24c5ac429fe2d5dccf5ff5e95d1af5e8b10d4457e590826d32"
     else
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-darwin-amd64.gz"
-      sha256 "3bff98cd5cbf3911a1eea56e12f64efbc152e9e7db783b0d3df10fd7dea89d26"
+      sha256 "9fb706462dab89b3e472b7f0c0295f411d3370fc38831200218e27284c9feca3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-linux-arm64.gz"
-      sha256 "a59a43cf2cf19e04d88b2adb19b57cb29433f28c5c077d264b0fdfae0d0f7fae"
+      sha256 "ff513a1addd67318e1c497d599f6fc6ed74014641e3c51a2ef7200e5dd6d1cf0"
     else
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-linux-amd64.gz"
-      sha256 "caf71b451cb5c0b32545e7a988634f3ae45190ae335a8f83c54651ddcfe55d69"
+      sha256 "59178d17fdfabdc524fc996082d7667649330d99a006b731a9fdc230af79eeb9"
     end
   end
 
