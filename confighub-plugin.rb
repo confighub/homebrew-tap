@@ -5,7 +5,7 @@
 class ConfighubPlugin < Formula
   desc "Durable configuration memory, field locks, and prod holds for coding agents"
   homepage "https://confighub.github.io/helm-expt/ai-agents/"
-  version "0.99.87"
+  version "0.99.88"
   license "MIT"
 
   on_macos do
