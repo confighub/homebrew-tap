@@ -11,20 +11,20 @@ class ConfighubPlugin < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-darwin-arm64.gz"
-      sha256 "b17cf2d27a6a048b74cc7458cc792921b72606cbc606df5e1b2e57a62d609f94"
+      sha256 "6c23c293b1ad7473b7b97678dfbc263766579a198ead52b03e218947762b1c62"
     else
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-darwin-amd64.gz"
-      sha256 "c8199d11058df7bf66830559cb03e0605f520fb96a4bce1c3c6cba3a00615381"
+      sha256 "c1d9f33215f0a4d0ff95920e3024b137c2aa36e96bc296898eb473ffbf92f3b5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-linux-arm64.gz"
-      sha256 "6536c171662c7500c6be585dc734e91dfb96a74153068e54bc687ead3243a8bb"
+      sha256 "25cfc39aec2077312270bca943021cc63c9a9d851da8e206697934be225029de"
     else
       url "https://github.com/confighubai/confighub-mini-plugin/releases/download/v#{version}/confighub-linux-amd64.gz"
-      sha256 "b1f78aa13fef42878a7008477e9df426a16b25dec4f0fcf906743c7f5f5915cf"
+      sha256 "a0dd186bf722981d65a21da916caa66c82c2411a9730c88149c0306e91da7723"
     end
   end
 
@@ -45,7 +45,7 @@ class ConfighubPlugin < Formula
       - Already use `cub` CLI? Install natively instead:
           cub plugin install confighubai/confighub-mini-plugin
       - Want to type `cub agent ...` without `cub` installed yet? Run:
-          confighub local shim
+          confighub agent setup
         (safely symlinks ~/.local/bin/cub -> confighub only when no real `cub` exists on PATH)
     EOS
   end
